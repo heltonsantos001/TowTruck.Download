@@ -27,7 +27,7 @@ ngrok http 8899
 > Sempre que a URL mudar, atualize `PublicApiBaseUrl` e gere um APK novo.
 
 ## Publicar na web
-É um site estático — hospede em qualquer lugar:
+É um site estático:
 - **Netlify / Vercel / Cloudflare Pages:** arraste a pasta `TowTruck.Download` (deploy por drag-and-drop) ou conecte o repositório.
 - **GitHub Pages:** suba a pasta e ative o Pages.
 - **Servidor próprio:** sirva a pasta como estática (Nginx/Apache).
