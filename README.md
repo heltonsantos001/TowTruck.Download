@@ -13,19 +13,6 @@ TowTruck.Download/
     └── vollta.apk      # APK público (gerado do TowTruck.Mobile em Release)
 ```
 
-## Como o app baixado acessa o servidor
-O APK em `downloads/vollta.apk` é buildado em **Release**, e nesse modo o app aponta para o
-**backend via ngrok** (constante `PublicApiBaseUrl` em `TowTruck.Mobile/Services/Configuration/AppConfig.cs`).
-Para o app funcionar para quem baixou, o **túnel ngrok precisa estar ativo** apontando para a API local:
-
-```powershell
-ngrok http 8899
-```
-
-> Dica: use um **domínio estático grátis** do ngrok (painel → Domains) para a URL não mudar:
-> `ngrok http --url=SEU-DOMINIO.ngrok-free.app 8899`.
-> Sempre que a URL mudar, atualize `PublicApiBaseUrl` e gere um APK novo.
-
 ## Publicar na web
 É um site estático:
 - **Netlify / Vercel / Cloudflare Pages:** arraste a pasta `TowTruck.Download` (deploy por drag-and-drop) ou conecte o repositório.
